@@ -1,0 +1,40 @@
+{
+  "title": "《聖經為寶》影像轉錄初錄",
+  "upload_type": "dataset",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Chu, Chen-Yu",
+      "orcid": "0009-0003-9738-6914"
+    }
+  ],
+  "description": "<p>光緒十一年刊印的中文基督教小冊，以《使徒行傳》開篇，依赦免、勸善、安慰與禱告等題串引新舊約經文，說明誦讀聖經的用途。</p><p>An 1885 Chinese Christian tract organized around biblical quotations on reading scripture, moral exhortation, consolation, and prayer.</p><p>哈佛燕京圖書館藏光緒十一年（1885）刊本，刊年見第 2 幅內封，正文見館方第 3–25 幅。本版納入第 3–25 幅，共 23 幅，館方來源合計 28 幅。第 1–2、26–28 幅在本版範圍之外。</p><p>原答保留 312 個文字單位、84 筆疑讀與 7 筆缺口。本版排除館藏後加標記 1 個單位。 AI 初錄、人工未校。</p><p>本版所用歷史文字出自 1885 年匿名刊本，依刊行年代與適用期限以公有領域文字提供。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。</p>",
+  "keywords": [
+    "聖經為寶",
+    "古籍數位化",
+    "影像轉錄",
+    "diplomatic transcription",
+    "digital humanities",
+    "晚清基督教",
+    "中文傳教小冊",
+    "聖經引文",
+    "木刻本",
+    "Late Qing Christianity",
+    "Chinese Christian tracts",
+    "biblical quotations",
+    "Chinese woodblock printing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://id.lib.harvard.edu/alma/990094312310203941/catalog",
+      "scheme": "url",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/sheng-jing-wei-bao-harvard-428685264/releases/tag/v0.1.0",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
+  ],
+  "license": "cc-by-4.0"
+}

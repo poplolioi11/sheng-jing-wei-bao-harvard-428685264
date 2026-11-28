@@ -1,0 +1,48 @@
+{
+  "schema": "antique-public-release-manifest/1",
+  "dataset_id": "HARVARD-DRS-428685264",
+  "version": "0.1.0",
+  "status": "versioned-initial-transcription",
+  "files": {
+    ".zenodo.json": {
+      "sha256": "d77d09a4f87fa60c88a2afc8396d59b378173b03eab4cd77f5079522b8940795",
+      "bytes": 1904
+    },
+    "CITATION.cff": {
+      "sha256": "25a1e6b308814f9a557389206579b647d06ef40a532c0ea52658558edba1fdfb",
+      "bytes": 877
+    },
+    "LICENSE.md": {
+      "sha256": "911b2888d22bbea09343be6c61ba86c67c8f25b286e72485a49df4ecf1cbc11a",
+      "bytes": 577
+    },
+    "PROVENANCE.md": {
+      "sha256": "ca4fc4ca1c2c5e3263be52a353704a1832828aaa4679e5f6cfb9db4c85e666cd",
+      "bytes": 1064
+    },
+    "README.md": {
+      "sha256": "cee0fada9c1c9145c74ef89865b4b3eeb9b86a0d31c82ed6affcef68cc753b16",
+      "bytes": 2139
+    },
+    "document.json": {
+      "sha256": "9a36e93fbd5fcf16a97171d0f34529da362c5237c2d5146d75dd39474451c13e",
+      "bytes": 132066
+    },
+    "tei.sidecar.json": {
+      "sha256": "e7bb1dcd3e3aa4105401350915a20871f83659bd4e8a649622a3cd69d9a34463",
+      "bytes": 36201
+    },
+    "text.sidecar.json": {
+      "sha256": "b9c9cb30a624748423e53a415d1946cb92ac5c5ecec4b3acf2aceb7dd39a0da1",
+      "bytes": 38286
+    },
+    "text.tei.xml": {
+      "sha256": "6ee9fc0ed494d7c30eeeb0ef69647e9c961a41571d0104734cb3835fdfa67d45",
+      "bytes": 29571
+    },
+    "text.txt": {
+      "sha256": "de8826944cbdb9c87ea3cf8aafb90e13d628cb03e2a35e033f7d5c1ead6b31ce",
+      "bytes": 16703
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "cff-version": "1.2.0",
+  "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
+  "type": "dataset",
+  "title": "《聖經為寶》影像轉錄初錄",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "given-names": "Chen-Yu",
+      "family-names": "Chu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "keywords": [
+    "聖經為寶",
+    "古籍數位化",
+    "影像轉錄",
+    "diplomatic transcription",
+    "digital humanities",
+    "晚清基督教",
+    "中文傳教小冊",
+    "聖經引文",
+    "木刻本",
+    "Late Qing Christianity",
+    "Chinese Christian tracts",
+    "biblical quotations",
+    "Chinese woodblock printing"
+  ],
+  "url": "https://github.com/poplolioi11/sheng-jing-wei-bao-harvard-428685264",
+  "date-released": "2026-11-29"
+}
