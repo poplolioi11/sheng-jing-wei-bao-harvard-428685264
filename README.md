@@ -1,4 +1,4 @@
-# 《聖經為寶》影像轉錄初錄
+# 聖經為寶(哈佛燕京圖書館 DRS 428685264,1885 年刊本)轉錄 / Sheng jing wei bao [Scripture as Treasure]: Transcription
 
 **v0.1.0 影像初錄・獨立校讀與人工校對待進行**
 
@@ -30,3 +30,15 @@ An 1885 Chinese Christian tract organized around biblical quotations on reading 
 ## 底本訂正
 
 歡迎透過 Issues 提供館方影格、文字單位識別與可核對的原圖依據。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.1.0 收錄 23 幅的 AI 影像初錄，逐幅獨立覆核待完成。
+
+引用請使用 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.24632807)。系列入口為 [全版本 DOI](https://doi.org/10.5281/zenodo.24632806)。
+
+檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/sheng-jing-wei-bao-harvard-428685264/releases/tag/v0.1.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->

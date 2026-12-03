@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
   "type": "dataset",
-  "title": "《聖經為寶》影像轉錄初錄",
+  "title": "聖經為寶(哈佛燕京圖書館 DRS 428685264,1885 年刊本)轉錄 / Sheng jing wei bao [Scripture as Treasure]: Transcription",
   "version": "0.1.0",
   "authors": [
     {
@@ -13,20 +13,35 @@
     }
   ],
   "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "聖經接受史",
+    "Bible Reception History",
     "聖經為寶",
-    "古籍數位化",
-    "影像轉錄",
-    "diplomatic transcription",
-    "digital humanities",
-    "晚清基督教",
-    "中文傳教小冊",
-    "聖經引文",
-    "木刻本",
-    "Late Qing Christianity",
+    "Sheng jing wei bao",
+    "DRS 428685264",
     "Chinese Christian tracts",
-    "biblical quotations",
-    "Chinese woodblock printing"
+    "華文基督教小冊",
+    "Missionary printing",
+    "傳教出版",
+    "Late Qing Christianity",
+    "晚清基督教",
+    "Bible",
+    "聖經",
+    "聖經研究",
+    "Biblical studies",
+    "傳教印刷"
   ],
   "url": "https://github.com/poplolioi11/sheng-jing-wei-bao-harvard-428685264",
-  "date-released": "2026-11-29"
+  "date-released": "2026-11-29",
+  "doi": "10.5281/zenodo.24632807",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24632806",
+      "description": "Zenodo series DOI for all versions"
+    }
+  ]
 }
