@@ -1,44 +1,17 @@
-# 聖經為寶(哈佛燕京圖書館 DRS 428685264,1885 年刊本)轉錄 / Sheng jing wei bao [Scripture as Treasure]: Transcription
+# 聖經為寶(光緒十一年刊本, DRS 428685264)轉錄 / Sheng jing wei bao [Scripture as Treasure]: Transcription
 
-**v0.1.0 影像初錄・獨立校讀與人工校對待進行**
+《聖經為寶》是光緒十一年（1885）刊印的中文基督教小冊，以《使徒行傳》開篇，依赦免、勸善、安慰與禱告等題串引新舊約經文，可用於研究晚清傳教出版與中文聖經接受史。這份 AI 輔助轉錄逐幅覆核全部 28 幅原圖，提供 417 個分層單元與原貌、閱讀兩種 TXT、JSON、TEI P5 及標記索引。保留原刻句讀與疑讀位置，未經專家審定。
 
-光緒十一年刊印的中文基督教小冊，以《使徒行傳》開篇，依赦免、勸善、安慰與禱告等題串引新舊約經文，說明誦讀聖經的用途。
+Sheng jing wei bao (Scripture as Treasure) is an 1885 Chinese Christian tract that opens with Acts and draws on biblical passages about forgiveness, moral instruction, consolation, and prayer. It supports studies of missionary print and Bible reception in late Qing China. This AI-assisted edition checks all 28 source canvases and provides 417 transcription units in JSON, reading and column TXT, TEI P5, and an annotation index. It retains printed stops and marks uncertain readings. It has not undergone expert review.
 
-An 1885 Chinese Christian tract organized around biblical quotations on reading scripture, moral exhortation, consolation, and prayer.
+- `text-reading.txt` 收正文與段落標題，保留可定位原刊句讀。
+- `text.txt` 逐欄收原字、引經小注及其他副文本。`document.json` 有欄位、疑讀及訂正依據。
+- `source-annotations.tsv` 列原書句讀、專名線與小注讀序標記。`text.tei.xml` 使用 TEI P5 並連回原圖。
+- `NOTES.md` 說明底本、納入範圍及各檔用途。`METHODS.md` 記錄轉錄方法與限制。`RIGHTS.md` 說明權利。
+- `CITATION.cff` 供版本引用，`SHA256SUMS` 供下載後核對。
 
-哈佛燕京圖書館藏光緒十一年（1885）刊本，刊年見第 2 幅內封，正文見館方第 3–25 幅。
-館藏為哈佛燕京圖書館 / Harvard-Yenching Library，來源識別為 HARVARD-DRS-428685264。本版納入第 3–25 幅，共 23 幅，館方來源合計 28 幅。第 1–2、26–28 幅在本版範圍之外。
+請引用實際使用版本的 DOI 及影幅或欄號。歡迎提供可對照原圖的疑讀訂正。
 
-原答保留 312 個文字單位、84 筆疑讀與 7 筆缺口。本版排除館藏後加標記 1 個單位。
-已核對每幅來源、應收文字層、欄位格式及匯出一致性。疑讀與缺口依來源影格和文字單位定位。初錄使用 claude-opus-5-5，獨立校讀與人工校對待進行。
+[館方書目](https://id.lib.harvard.edu/alma/990094312310203941/catalog) · [作品系列](https://doi.org/10.5281/zenodo.24632806) · [前版](https://doi.org/10.5281/zenodo.24632807)
 
-[館藏書目](https://id.lib.harvard.edu/alma/990094312310203941/catalog) · [IIIF 影格清單](https://mps.lib.harvard.edu/iiif/2/URN-3:FHCL:30885603)
-
-## 檔案與引用
-
-- [JSON](document.json) 記錄文字、來源定位、欄序、疑讀與缺口。
-- [TXT](text.txt) 及[字元位置索引](text.sidecar.json) 提供逐單位對照。
-- [TEI XML](text.tei.xml) 及[影格與單位索引](tei.sidecar.json) 提供 XML 檢索。
-- [CITATION.cff](CITATION.cff) 記錄引用版本。建議引用時附館方影格及單位識別。
-
-整理者為曲宸宇（Chu, Chen-Yu）。 [ORCID](https://orcid.org/0009-0003-9738-6914) · [GitHub](https://github.com/poplolioi11)
-
-## 權利
-
-本版所用歷史文字出自 1885 年匿名刊本，依刊行年代與適用期限以公有領域文字提供。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。分層用途與館方來源見 [LICENSE.md](LICENSE.md)。
-
-## 底本訂正
-
-歡迎透過 Issues 提供館方影格、文字單位識別與可核對的原圖依據。
-
-<!-- ancient-archive-citation:start -->
-
-## 版本與封存
-
-固定版 v0.1.0 收錄 23 幅的 AI 影像初錄，逐幅獨立覆核待完成。
-
-引用請使用 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.24632807)。系列入口為 [全版本 DOI](https://doi.org/10.5281/zenodo.24632806)。
-
-檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/sheng-jing-wei-bao-harvard-428685264/releases/tag/v0.1.0) 內附的校驗清單核對。
-
-<!-- ancient-archive-citation:end -->
+Cite the specific release DOI and include the source canvas or column ID. See the Notes, Methods, and Rights files for coverage, provenance, and reuse information.
